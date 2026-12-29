@@ -1,0 +1,33 @@
+{
+ "n": 5987,
+ "name": "Rural Know-How Chronicler",
+ "function": "Diary of property stories and memory",
+ "palette": "#72efdd",
+ "layout": "dial",
+ "port": 59870,
+ "defaults": [
+  58.0,
+  14.5,
+  3.0,
+  8.0
+ ],
+ "result": [
+  43.5,
+  5.44,
+  38.5,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (rural know-how entries)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 22 h64 v76 H28 Z\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M42 44 h36 M42 62 h36 M42 80 h22\" stroke=\"#72efdd\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
